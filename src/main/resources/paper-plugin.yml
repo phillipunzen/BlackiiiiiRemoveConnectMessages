@@ -1,0 +1,4 @@
+name: BlackiiiiiRemoveConnectMessages
+version: '1.0'
+main: de.phillipunzen.blackiiiiiRemoveConnectMessages.BlackiiiiiRemoveConnectMessages
+api-version: '1.21'
